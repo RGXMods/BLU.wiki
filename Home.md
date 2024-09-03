@@ -7,21 +7,19 @@
 If you’re new to BLU, start here to learn how to install and configure the add-on. This section will guide you through the basics and help you get BLU up and running quickly.
 
 - **[Installation Instructions](Installation-Instructions)**
-- **[Basic Configuration](Basic-Configuration)**
 - **[Supported Game Versions](Supported-Game-Versions)**
 
 ## Documentation Overview
 Explore detailed documentation for BLU, covering everything from versioning standards to advanced customization. These documents are essential for both users and contributors.
 
-### Core Documents
-- **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
-- **[Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
-
 ### User Guides
+- **[Basic Configuration](Basic-Configuration):** Learn how to set up and customize BLU to fit your gameplay style.
 - **[Customizing Sound Profiles](customizing-sound-profiles.md)** *(link to be added if available)*: A step-by-step guide to setting up and managing custom sound profiles.
 - **[Troubleshooting Common Issues](troubleshooting.md)** *(link to be added if available)*: Solutions to common problems and tips for troubleshooting issues with BLU.
 
 ### Developer Resources
+- **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
+- **[Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
 - **[Interacting with the Blizzard API](blizzard-api-interaction.md)** *(link to be added if available)*: Documentation on how BLU interacts with the Blizzard API to enhance your World of Warcraft experience.
 - **[Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)**: Stay updated with the latest changes, version histories, and detailed changelogs.
 
