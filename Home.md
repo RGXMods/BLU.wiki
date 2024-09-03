@@ -22,17 +22,23 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 - **[Troubleshooting Common Issues](troubleshooting.md)** *(link to be added if available)*: Solutions to common problems and tips for troubleshooting issues with BLU.
 
 ### Developer Resources
-- **[API Documentation](api-documentation.md)** *(link to be added if available)*: For developers looking to integrate BLU with other add-ons or create new features.
-- **[Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)** *(link to be added if available)*: Stay updated with the latest changes, version histories, and detailed changelogs.
+- **[Interacting with the Blizzard API](blizzard-api-interaction.md)** *(link to be added if available)*: Documentation on how BLU interacts with the Blizzard API to enhance your World of Warcraft experience.
+- **[Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)**: Stay updated with the latest changes, version histories, and detailed changelogs.
 
 ## Community and Support
 Join the vibrant BLU community to ask questions, share ideas, and contribute to the project’s development.
 
 - **[BLU Discussions](https://github.com/donniedice/BLU/discussions):** Connect with other BLU users, ask questions, and share your experiences.
-- **Support the Project:** Consider supporting BLU's development by [buying a coffee](#) or donating via [CashApp](#).
+- **[Report Issues](https://github.com/donniedice/BLU/issues):** Found a bug or have a feature request? Report it in the Issues section.
 
-## Stay Updated
-Follow the latest developments and updates to BLU by checking out our [changelog](changelog.md) and [releases](https://github.com/donniedice/BLU/releases). Be sure to star the project on GitHub to show your support and receive notifications on new releases.
+## Support the Project
+If you find BLU helpful and want to support its continued development, you can contribute in several ways:
+
+- **[Buy Me a Coffee](https://www.buymeacoffee.com/donniedice):** Show your appreciation and support the project with a small donation.
+- **[Donate via CashApp](https://bit.ly/3fyxxSU):** Another option to support BLU financially.
+
+### Stay Updated
+Follow the latest developments and updates to BLU by checking out our [changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt) and [releases](https://github.com/donniedice/BLU/releases). Be sure to star the project on GitHub to show your support and receive notifications on new releases.
 
 ---
 
