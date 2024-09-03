@@ -1,7 +1,7 @@
 # Supported Game Versions
 
 ## Introduction
-BLU (Better Level Up!) is designed to enhance your World of Warcraft experience by providing customizable sound options for various in-game events. This guide outlines the versions of World of Warcraft that are supported by BLU, ensuring compatibility across different game modes and expansions.
+BLU (Better Level Up!) is designed to enhance your World of Warcraft experience by providing customizable sound options for various in-game events. This guide outlines the versions of World of Warcraft that are supported by BLU, including any limitations in feature support.
 
 ---
 
@@ -15,14 +15,14 @@ BLU is compatible with multiple versions of World of Warcraft, allowing you to e
 - **Supported Features**: BLU provides sound enhancements for events such as leveling up, gaining reputation, earning achievements, completing Trading Post activities, and more.
 
 ### 1.2 Classic WoW
-- **Compatibility**: Full support
-- **Description**: BLU is fully compatible with Classic WoW, including the latest updates like Season of Discovery and Classic Hardcore modes.
-- **Supported Features**: BLU supports sound enhancements for leveling up, gaining reputation, and other key events in Classic WoW, providing a nostalgic yet fresh auditory experience.
+- **Compatibility**: Partial support
+- **Description**: BLU is compatible with Classic WoW, including the latest updates like Season of Discovery and Classic Hardcore modes. However, some features available in the Retail version are not supported due to the limitations of the Classic client.
+- **Supported Features**: BLU supports sound enhancements for leveling up, gaining reputation, and other key events in Classic WoW. Features related to newer systems, such as Trading Post activities and Dragonflight renown, are excluded.
 
 ### 1.3 Classic Cataclysm
-- **Compatibility**: Full support
-- **Description**: BLU is also fully compatible with the Classic Cataclysm version of World of Warcraft. This version brings back the Cataclysm expansion's content while retaining the classic gameplay feel.
-- **Supported Features**: Similar to other versions, BLU enhances sound effects for various in-game events in Classic Cataclysm.
+- **Compatibility**: Partial support
+- **Description**: BLU is also compatible with the Classic Cataclysm version of World of Warcraft. While it supports most features, some that are specific to Retail content, like Trading Post and certain achievements, are not available.
+- **Supported Features**: BLU enhances sound effects for various in-game events in Classic Cataclysm, similar to Classic WoW. Features tied to content introduced in later expansions, such as certain reputation systems and Trading Post activities, are excluded.
 
 ---
 
