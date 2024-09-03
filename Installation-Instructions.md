@@ -1,7 +1,7 @@
 # Installation Instructions
 
 ## Introduction
-This page will guide you through the process of installing the BLU (Better Level Up!) add-on for World of Warcraft. Whether you prefer manual installation or using an app like CurseForge or Wago, we've got you covered. Additionally, if you're interested in testing new features, you can access the alpha branch of BLU on CurseForge.
+This page will guide you through the process of installing the BLU | Better Level Up! add-on for World of Warcraft. Whether you prefer manual installation or using an app like CurseForge or Wago, we've got you covered. Additionally, if you're interested in testing new features, you can access the alpha branch of BLU on CurseForge.
 
 ---
 
