@@ -15,7 +15,7 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 
 ### Core Documents
 - **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
-- **[Comprehensive Guide: Adding Custom Sounds](custom-sounds-guide.md):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
+- **[Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
 - **[Advanced Configuration](advanced-configuration.md)** *(link to be added if available)*: Dive into the advanced settings and customization options available in BLU.
 
 ### User Guides
