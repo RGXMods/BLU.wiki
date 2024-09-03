@@ -16,7 +16,6 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 ### Core Documents
 - **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
 - **[Comprehensive Guide: Adding Custom Sounds](custom-sounds-guide.md):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
-- **[Contribution Guidelines](contribution-guidelines.md)** *(link to be added if available)*: Understand how to contribute to BLU, including coding standards, submitting pull requests, and reporting issues.
 - **[Advanced Configuration](advanced-configuration.md)** *(link to be added if available)*: Dive into the advanced settings and customization options available in BLU.
 
 ### User Guides
@@ -25,16 +24,13 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 
 ### Developer Resources
 - **[API Documentation](api-documentation.md)** *(link to be added if available)*: For developers looking to integrate BLU with other add-ons or create new features.
-- **[Versioning and Changelog](changelog.md)** *(link to be added if available)*: Stay updated with the latest changes, version histories, and detailed changelogs.
+- **[Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)** *(link to be added if available)*: Stay updated with the latest changes, version histories, and detailed changelogs.
 
 ## Community and Support
 Join the vibrant BLU community to ask questions, share ideas, and contribute to the project’s development.
 
 - **[BLU Discussions](https://github.com/donniedice/BLU/discussions):** Connect with other BLU users, ask questions, and share your experiences.
 - **Support the Project:** Consider supporting BLU's development by [buying a coffee](#) or donating via [CashApp](#).
-
-## Contribute to BLU
-Interested in contributing to BLU? Check out the [Contribution Guidelines](contribution-guidelines.md) for information on how to get started. We welcome contributions from developers, designers, and community members.
 
 ## Stay Updated
 Follow the latest developments and updates to BLU by checking out our [changelog](changelog.md) and [releases](https://github.com/donniedice/BLU/releases). Be sure to star the project on GitHub to show your support and receive notifications on new releases.
