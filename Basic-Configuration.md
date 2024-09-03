@@ -1,7 +1,7 @@
 # Basic Configuration
 
 ## Introduction
-Once you’ve installed the BLU (Better Level Up!) add-on, the next step is to configure it according to your preferences. This guide will walk you through the basic configuration options available in BLU, ensuring you get the most out of your enhanced World of Warcraft experience.
+Once you’ve installed the BLU | Better Level Up! add-on, the next step is to configure it according to your preferences. This guide will walk you through the basic configuration options available in BLU, ensuring you get the most out of your enhanced World of Warcraft experience.
 
 ---
 
