@@ -111,11 +111,3 @@ If you’ve made changes to BLU and want to reset everything back to default:
 
 3. **Confirm Reset:**
    - You may be asked to confirm your action. Click `Yes` to proceed with the reset.
-
----
-
-## Conclusion
-
-Configuring BLU to suit your gameplay style is simple and straightforward with these basic options. Whether you’re customizing sounds, adjusting volume levels, or managing notifications, BLU gives you the flexibility to create a personalized World of Warcraft experience. For more advanced configuration options, check out our [Advanced Configuration](#) guide.
-
-If you encounter any issues or need further assistance, feel free to reach out to the community via our [Discussions page](https://github.com/donniedice/BLU/discussions) or report a problem through the [Issues page](https://github.com/donniedice/BLU/issues).
