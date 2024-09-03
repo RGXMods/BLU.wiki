@@ -1,7 +1,7 @@
 # Supported Game Versions
 
 ## Introduction
-BLU (Better Level Up!) is designed to enhance your World of Warcraft experience by providing customizable sound options for various in-game events. This guide outlines the versions of World of Warcraft that are supported by BLU, including any limitations in feature support.
+BLU | Better Level Up! is designed to enhance your World of Warcraft experience by providing customizable sound options for various in-game events. This guide outlines the versions of World of Warcraft that are supported by BLU, including any limitations in feature support.
 
 ---
 
