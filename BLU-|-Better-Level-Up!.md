@@ -1,7 +1,7 @@
-# Welcome to the BLU Wiki
+# Welcome to BLU | Wiki
 
 ## What is BLU?
-**BLU (Better Level Up!)** is a customizable add-on for World of Warcraft that enhances your gameplay by introducing unique sounds from a variety of popular games. It triggers these sounds during key in-game events, such as leveling up, gaining reputation, and completing quests, making your World of Warcraft experience more immersive and personalized.
+**BLU | Better Level Up!** is a customizable add-on for World of Warcraft that enhances your gameplay by introducing unique sounds from a variety of popular games. It triggers these sounds during key in-game events, such as leveling up, gaining reputation, and completing quests, making your World of Warcraft experience more immersive and personalized.
 
 ## Getting Started
 If you’re new to BLU, start here to learn how to install and configure the add-on. This section will guide you through the basics and help you get BLU up and running quickly.
