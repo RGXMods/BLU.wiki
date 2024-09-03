@@ -14,8 +14,8 @@ If you’re new to BLU, start here to learn how to install and configure the add
 Explore detailed documentation for BLU, covering everything from versioning standards to advanced customization. These documents are essential for both users and contributors.
 
 ### Core Documents
-- **[Changelog Standards](changelog-standards.md)**: Learn about our versioning practices and how we maintain a consistent changelog across updates.
-- **[Comprehensive Guide: Adding Custom Sounds](custom-sounds-guide.md)**: Follow this detailed guide to add and integrate your own custom sounds into BLU.
+- **[Changelog Standards](changelog-standards.md):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
+- **[Comprehensive Guide: Adding Custom Sounds](custom-sounds-guide.md):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
 - **[Contribution Guidelines](contribution-guidelines.md)** *(link to be added if available)*: Understand how to contribute to BLU, including coding standards, submitting pull requests, and reporting issues.
 - **[Advanced Configuration](advanced-configuration.md)** *(link to be added if available)*: Dive into the advanced settings and customization options available in BLU.
 
@@ -30,8 +30,8 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 ## Community and Support
 Join the vibrant BLU community to ask questions, share ideas, and contribute to the project’s development.
 
-- **[BLU Discussions](https://github.com/donniedice/BLU/discussions)**: Connect with other BLU users, ask questions, and share your experiences.
-- **Support the Project**: Consider supporting BLU's development by [buying a coffee](#) or [donating via CashApp](#).
+- **[BLU Discussions](https://github.com/donniedice/BLU/discussions):** Connect with other BLU users, ask questions, and share your experiences.
+- **Support the Project:** Consider supporting BLU's development by [buying a coffee](#) or donating via [CashApp](#).
 
 ## Contribute to BLU
 Interested in contributing to BLU? Check out the [Contribution Guidelines](contribution-guidelines.md) for information on how to get started. We welcome contributions from developers, designers, and community members.
