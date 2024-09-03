@@ -1,3 +1,4 @@
+# BLU | Better Level Up!
 # Welcome to BLU | Wiki
 
 ## What is BLU?
