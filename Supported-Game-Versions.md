@@ -60,9 +60,3 @@ BLU is continuously updated to ensure compatibility with future versions and upd
 - **Community Feedback**: We also rely on community feedback to address any compatibility issues that may arise. If you encounter any problems, please report them on our [Issues page](https://github.com/donniedice/BLU/issues).
 
 ---
-
-## Conclusion
-
-BLU is designed to enhance your World of Warcraft experience across multiple versions of the game, from Retail to Classic and beyond. By staying up-to-date with both stable and alpha releases, you can enjoy the latest features and improvements as they become available. If you have any questions about compatibility or need assistance, feel free to reach out via our [Discussions page](https://github.com/donniedice/BLU/discussions).
-
-Thank you for using BLU, and happy leveling!
