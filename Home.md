@@ -7,8 +7,8 @@
 If you’re new to BLU, start here to learn how to install and configure the add-on. This section will guide you through the basics and help you get BLU up and running quickly.
 
 - **[Installation Instructions](Installation-Instructions)**
-- **[Basic Configuration](#basic-configuration)**
-- **[Supported Game Versions](#supported-game-versions)**
+- **[Basic Configuration](Basic-Configuration)**
+- **[Supported Game Versions](Supported-Game-Versions)**
 
 ## Documentation Overview
 Explore detailed documentation for BLU, covering everything from versioning standards to advanced customization. These documents are essential for both users and contributors.
