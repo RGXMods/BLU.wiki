@@ -52,7 +52,7 @@ Download the add-on from one of these sources:
 
 ### 3.2 Install BLU
 
-1. **Search** for `BLU (Better Level Up!)` in the CurseForge app.
+1. **Search** for `BLU | Better Level Up!` in the CurseForge app.
 2. **Select** the version:
    - **Stable**: Click `Install`.
    - **Alpha**: Go to `Versions`, filter by `Alpha`, and click `Install`.
