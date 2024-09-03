@@ -58,5 +58,3 @@ BLU is continuously updated to ensure compatibility with future versions and upd
 ### 4.1 Monitoring Updates
 - **Regular Updates**: We regularly monitor updates from Blizzard to ensure that BLU remains compatible with all supported game versions.
 - **Community Feedback**: We also rely on community feedback to address any compatibility issues that may arise. If you encounter any problems, please report them on our [Issues page](https://github.com/donniedice/BLU/issues).
-
----
