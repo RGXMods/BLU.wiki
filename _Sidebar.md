@@ -1,7 +1,6 @@
 # BLU | Wiki
 
 ## **Overview**
-- [Home](Home)
 - [What is BLU?](Home#what-is-blu)
 - [Getting Started](Home#getting-started)
 
