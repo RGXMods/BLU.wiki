@@ -14,7 +14,7 @@ If you’re new to BLU, start here to learn how to install and configure the add
 Explore detailed documentation for BLU, covering everything from versioning standards to advanced customization. These documents are essential for both users and contributors.
 
 ### Core Documents
-- **[Changelog Standards](changelog-standards.md):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
+- **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
 - **[Comprehensive Guide: Adding Custom Sounds](custom-sounds-guide.md):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
 - **[Contribution Guidelines](contribution-guidelines.md)** *(link to be added if available)*: Understand how to contribute to BLU, including coding standards, submitting pull requests, and reporting issues.
 - **[Advanced Configuration](advanced-configuration.md)** *(link to be added if available)*: Dive into the advanced settings and customization options available in BLU.
