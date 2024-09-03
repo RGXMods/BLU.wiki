@@ -21,7 +21,6 @@ Explore detailed documentation for BLU, covering everything from versioning stan
 - **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
 - **[Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
 - **[Interacting with the Blizzard API](blizzard-api-interaction.md)** *(link to be added if available)*: Documentation on how BLU interacts with the Blizzard API to enhance your World of Warcraft experience.
-- **[Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)**: Stay updated with the latest changes, version histories, and detailed changelogs.
 
 ## Community and Support
 Join the vibrant BLU community to ask questions, share ideas, and contribute to the project’s development.
