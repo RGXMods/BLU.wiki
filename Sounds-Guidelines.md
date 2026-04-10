@@ -12,6 +12,7 @@ It also covers:
 - adding personal custom files without writing your own addon
 
 The old `edit BLU files directly` workflow is no longer the recommended path.
+The audio creation and editing method is unchanged.
 
 ---
 
@@ -30,6 +31,51 @@ BLU supports two different sound pack styles:
    - does **not** use BLU's 3-variant volume switching
 
 Both are valid. Use the one that matches the kind of pack you want to publish.
+
+---
+
+## Audio Creation Workflow
+
+The method and tools used to create and modify the audio tracks stay the same. What changed is how the finished files are organized and registered.
+
+### Step 1: Prepare The Base Audio In Audacity
+
+1. Open the source audio in Audacity.
+2. Trim silence from the beginning and end.
+3. Normalize the track.
+4. Export the main version as OGG.
+
+Recommended export target:
+
+- OGG Vorbis
+- mono when possible
+- 48000 Hz
+- keep the cleaned main file as the medium version
+
+Example output:
+
+```text
+victory_med.ogg
+```
+
+### Step 2: Create Low And High Variants In Adobe Audition
+
+Use the same process you were already using for volume variants:
+
+1. Open the exported medium track in Adobe Audition.
+2. Create a quieter copy for the low version.
+3. Create a louder copy for the high version.
+4. Export without markers or extra metadata.
+
+Example output set:
+
+```text
+victory_low.ogg
+victory_med.ogg
+victory_high.ogg
+```
+
+The important clarification for BLU is the file naming and how the pack is registered, not a change to the audio-editing workflow.
 
 ---
 
