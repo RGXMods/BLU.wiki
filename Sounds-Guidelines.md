@@ -1,143 +1,240 @@
-# Comprehensive Guide: Adding Custom Sounds to the BLU (Better Level Up!) Addon
+# BLU Sound Pack Guide
 
-This guide provides a detailed process for adding and integrating custom sounds into the BLU addon. The steps are organized to ensure consistency, clarity, and completeness in the addition of new sound assets.
+This page covers the current BLU-compatible workflow for:
+
+- building a separate addon that registers a sound pack with BLU
+- creating a sound with `low`, `medium`, and `high` volume variants
+- adding personal custom files without writing your own addon
+
+The old `edit BLU files directly` workflow is no longer the recommended path.
 
 ---
 
 ## Overview
 
-Adding custom sounds to the BLU addon involves several key steps:
-1. **Sound Preparation:** Processing and exporting sound files using audio editing tools.
-2. **File Organization:** Structuring sound files within the addon directory.
-3. **Code Integration:** Updating the `sounds.lua` file to reference new sounds.
-4. **Testing and Validation:** Ensuring the sounds function correctly within the addon.
+BLU supports two different integration styles:
 
-Following this guide ensures all aspects of sound integration adhere to BLU's standards.
+1. **Full BLU-compatible sound pack**
+   - best option for addon authors
+   - supports `_low`, `_med`, and `_high` variants
+   - registers through `BLU:RegisterSoundPack(...)`
 
----
+2. **Simple external bridge pack**
+   - quickest option for a single file per sound
+   - registers through `BLU:RegisterExternalSoundPack(...)`
+   - does **not** use BLU's 3-variant volume switching
 
-## Step 1: Sound Preparation
-
-### 1.1 Importing and Editing Audio Files
-
-1. **Launch Audacity:**
-   - Open the audio file you want to use in Audacity.
-   - **Example:** `victory_fanfare.mp3`
-
-2. **Trim Silence:**
-   - Highlight the portions of the audio containing silence at the beginning and end.
-   - Use `Edit > Remove Special > Trim Audio` to remove these sections.
-
-3. **Normalize Loudness:**
-   - Select the entire audio track (Ctrl + A).
-   - Navigate to `Effect > Volume and Compression > Loudness Normalization`.
-   - Set the following parameters:
-     - **Perceived Loudness:** `-23.0 LUFS`
-     - **Treat Mono as Dual-Mono:** Enabled
-   - Click `OK` to apply.
-
-4. **Export Audio:**
-   - Go to `File > Export > Export as OGG`.
-   - **Format:** OGG Vorbis
-   - **Channel:** Mono
-   - **Sample Rate:** 48000 Hz
-   - **Quality:** 10
-   - Save the file as `sound_name_med.ogg` (e.g., `victory_fanfare_med.ogg`).
-
-
-
-section below uses audition, 
-
-open med dtrack remoeve markers meta data, jexplort to production dir for sounds then modify db and export high and low vol tracks
-
-### 1.2 Adjusting Volume Levels in Adobe Audition
-
-1. **Open the Exported OGG File:**
-   - Load the `sound_name_med.ogg` file into Adobe Audition.
-
-2. **Create Low Volume Track:**
-   - Select all audio (Ctrl + A).
-   - Adjust the volume to `-10 dB`.
-   - Export the audio with default settings:
-     - **Untick** `Include Markers and Other Metadata`.
-     - Save as `sound_name_md.ogg`.
-
-3. **Create High Volume Track:**
-   - Undo the volume adjustment (Ctrl + Z).
-   - Set the volume to `+10 dB`.
-   - Export the audio as `sound_name_high.ogg`.
-
-Repeat this process for each sound you intend to add.
+If you want a sound pack that behaves like BLU's built-in packs, use the first option.
 
 ---
 
-## Step 2: File Organization
+## Create A 3-Variant Sound
 
-### 2.1 Structuring Sound Files
+Each BLU-compatible sound should use the same base name with three OGG files:
 
-1. **Directory Structure:**
-   - Place all `*.ogg` files in the `BLU/sounds/` directory.
-   - Ensure that each sound file is named following the pattern `sound_name_low.ogg`, `sound_name_med.ogg`, and `sound_name_high.ogg`.
+```text
+victory_low.ogg
+victory_med.ogg
+victory_high.ogg
+```
 
-   **Example:**
+Notes:
 
-    ```
-    BLU/
-    ├── sounds/
-    │   ├── victory_fanfare_low.ogg
-    │   ├── victory_fanfare_med.ogg
-    │   └── victory_fanfare_high.ogg
+- BLU uses the `_med.ogg` file as the registered base path.
+- When the player selects Low or High in BLU, it swaps to `_low.ogg` or `_high.ogg`.
+- For the cleanest compatibility, use `.ogg` for these 3-variant pack sounds.
+
+Recommended export target:
+
+- mono or clean stereo source
+- trimmed start/end silence
+- consistent loudness across the three variants
+- keep the same exact filename stem for all three files
+
+Example volume workflow:
+
+1. Export your main version as `victory_med.ogg`.
+2. Export a quieter copy as `victory_low.ogg`.
+3. Export a louder copy as `victory_high.ogg`.
+
 ---
 
-## Step 3: Code Integration
+## Recommended Addon Layout
 
-### 3.1 Updating the `sounds.lua` File
+Create a separate addon folder for your pack instead of editing BLU itself.
 
-1. **Open the `sounds.lua` File:**
-   - Located at `Interface\Addons\BLU\sounds.lua`.
+```text
+Interface/
+\-- AddOns/
+    \-- MyBLUSoundPack/
+        |-- MyBLUSoundPack.toc
+        |-- MyBLUSoundPack.lua
+        \-- media/
+            \-- sounds/
+                |-- victory_low.ogg
+                |-- victory_med.ogg
+                |-- victory_high.ogg
+                |-- quest_low.ogg
+                |-- quest_med.ogg
+                \-- quest_high.ogg
+```
 
-2. **Add New Sound Options:**
-   - Update the `soundOptions` table to include your new sound.
+---
 
-   **Example**
-   ```
-    soundOptions = {
-        "Victory Fanfare",
-        "Achievement Unlocked",
-        ...
-    }
-3. **Define Sound Paths:**
-   - Add your sound file paths to the `sounds` table.
+## Register A Full BLU-Compatible Pack
 
-    **Example**
-    ```
-    sounds = {
-        [3] = {
-            [1] = "Interface\\Addons\\BLU\\sounds\\victory_fanfare_low.ogg",
-            [2] = "Interface\\Addons\\BLU\\sounds\\victory_fanfare_med.ogg",
-            [3] = "Interface\\Addons\\BLU\\sounds\\victory_fanfare_high.ogg"
+Use `BLU:RegisterSoundPack(...)` when you want BLU to treat your pack like a native multi-volume pack.
+
+### Example TOC
+
+```toc
+## Interface: 120001
+## Title: My BLU Sound Pack
+## Author: You
+## OptionalDeps: BLU
+
+MyBLUSoundPack.lua
+```
+
+### Example Lua
+
+```lua
+local frame = CreateFrame("Frame")
+frame:RegisterEvent("PLAYER_LOGIN")
+frame:SetScript("OnEvent", function()
+    local BLU = _G.BLU
+    if not BLU or type(BLU.RegisterSoundPack) ~= "function" then
+        return
+    end
+
+    BLU:RegisterSoundPack("my_blu_pack", "My BLU Pack", {
+        my_blu_pack_victory = {
+            name = "Victory",
+            file = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\victory_med.ogg",
+            category = "all",
+            source = "BLU",
         },
-        ...
-    }
+        my_blu_pack_quest = {
+            name = "Quest Reward",
+            file = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\quest_med.ogg",
+            category = "all",
+            source = "BLU",
+        },
+        my_blu_pack_level = {
+            name = "Level Up",
+            file = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\level_med.ogg",
+            category = "all",
+            source = "BLU",
+        },
+    })
+
+    if type(BLU.RefreshSoundPackUI) == "function" then
+        BLU.RefreshSoundPackUI()
+    end
+end)
+```
+
+Important details:
+
+- Register the `_med.ogg` file path, not `_low.ogg` or `_high.ogg`.
+- Keep `source = "BLU"` so BLU applies its built-in volume variant switching.
+- `category = "all"` makes the sound show up for every supported BLU event.
+- Use your own unique sound IDs and pack ID to avoid collisions.
+
 ---
 
-## Step 4: Testing and Validation
+## Register A Simple External Pack
 
-### 4.1 In-Game Testing
+Use `BLU:RegisterExternalSoundPack(...)` if you only want to expose direct file paths.
 
-1. **Launch World of Warcraft:**
-   - Load the game and ensure the BLU addon is enabled.
+```lua
+local frame = CreateFrame("Frame")
+frame:RegisterEvent("PLAYER_LOGIN")
+frame:SetScript("OnEvent", function()
+    local BLU = _G.BLU
+    if not BLU or type(BLU.RegisterExternalSoundPack) ~= "function" then
+        return
+    end
 
-2. **Trigger Events:**
-   - Perform in-game actions that trigger sounds (e.g., level up, achievement).
-   - Confirm that the new sounds play correctly.
+    BLU:RegisterExternalSoundPack("My Simple Pack", {
+        { name = "Victory", path = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\victory_med.ogg" },
+        { name = "Quest Reward", path = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\quest_med.ogg" },
+        { name = "Level Up", path = "Interface\\AddOns\\MyBLUSoundPack\\media\\sounds\\level_med.ogg" },
+    })
+end)
+```
 
-3. **Debugging:**
-   - If the sounds do not play, double-check the file paths and volume levels in the `sounds.lua` file.
-   - Ensure that the `sounds.lua` file has been saved and reloaded in the game.
+Use this only when you want a simple bridge entry. BLU will play the file you register directly and will not swap between `_low`, `_med`, and `_high` for this API.
 
 ---
 
-## Conclusion
+## Personal Custom Sounds
 
-By following this guide, you will successfully add and integrate custom sounds into the BLU addon, enhancing the user experience with personalized audio cues.
+If you are not building an addon and just want your own files available in BLU, the recommended folder is:
+
+```text
+Interface\AddOns\BLU\user\sounds\
+```
+
+BLU can also resolve custom files from these common locations:
+
+- `Interface\AddOns\`
+- `Interface\AddOns\sounds\`
+- `Interface\AddOns\BLU\`
+- `Interface\AddOns\BLU\sounds\`
+- `Interface\AddOns\BLU\user\`
+- `Interface\AddOns\BLU\user\sounds\`
+- `Interface\AddOns\BLU\media\`
+- `Interface\AddOns\BLU\media\sounds\`
+
+After placing the files:
+
+1. Open `/blu`
+2. Go to the `Sounds` tab
+3. Use `Add Custom Sound`
+4. Enter `myfile` or `myfile.ogg`
+
+You can also use:
+
+```text
+/blu addcustom myfile
+/blu refresh
+```
+
+BLU will search the supported folders and store the resolved match in your profile.
+
+---
+
+## Testing
+
+After installing or updating your sound pack:
+
+1. Reload the UI with `/reload`
+2. Open `/blu`
+3. Check the sound dropdowns for your pack
+4. Test the sound at Low, Medium, and High
+5. If needed, run `/blu refresh` and `/blu rescan`
+
+If your pack does not appear:
+
+- confirm BLU is loaded
+- confirm your addon is enabled
+- confirm the file paths start with `Interface\\AddOns\\`
+- confirm your filenames match exactly, including `_low`, `_med`, and `_high`
+- confirm you registered the `_med.ogg` file for full BLU-compatible packs
+
+---
+
+## Quick Reference
+
+Use this for full BLU behavior:
+
+```lua
+BLU:RegisterSoundPack(...)
+```
+
+Use this for simple direct-path bridge entries:
+
+```lua
+BLU:RegisterExternalSoundPack(...)
+```

@@ -13,7 +13,7 @@
 
 ## **Developer Resources**
 - [Changelog Standards](Changelog-Standards)
-- [Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines)
+- [BLU Sound Pack Guide](Sounds-Guidelines)
 - [Interacting with the Blizzard API](blizzard-api-interaction.md) *(link to be added if available)*
 - [Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)
 
