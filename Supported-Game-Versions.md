@@ -1,60 +1,56 @@
 # Supported Game Versions
 
-## Introduction
-BLU | Better Level Up! is designed to enhance your World of Warcraft experience by providing customizable sound options for various in-game events. This guide outlines the versions of World of Warcraft that are supported by BLU, including any limitations in feature support.
+This page reflects BLU's current supported WoW client targets.
 
 ---
 
-## 1. Supported Versions of World of Warcraft
+## Current Support
 
-BLU is compatible with multiple versions of World of Warcraft, allowing you to enjoy enhanced audio experiences across different gameplay modes. Below are the specific game versions that BLU supports:
+### WoW Retail
 
-### 1.1 Retail (The War Within)
-- **Compatibility**: Full support
-- **Description**: The retail version of World of Warcraft, also known as The War Within, is fully supported by BLU. This includes all the latest expansions and content updates.
-- **Supported Features**: BLU provides sound enhancements for events such as leveling up, gaining reputation, earning achievements, completing Trading Post activities, and more.
+- **Status:** Supported
+- **Interface version:** `120001`
+- **Notes:** This is the actively supported BLU branch.
 
-### 1.2 Classic WoW
-- **Compatibility**: Partial support
-- **Description**: BLU is compatible with Classic WoW, including the latest updates like Season of Discovery and Classic Hardcore modes. However, some features available in the Retail version are not supported due to the limitations of the Classic client.
-- **Supported Features**: BLU supports sound enhancements for leveling up, gaining reputation, and other key events in Classic WoW. Features related to newer systems, such as Trading Post activities and Dragonflight renown, are excluded.
+BLU's current Retail feature set includes:
 
-### 1.3 Classic Cataclysm
-- **Compatibility**: Partial support
-- **Description**: BLU is also compatible with the Classic Cataclysm version of World of Warcraft. While it supports most features, some that are specific to Retail content, like Trading Post and certain achievements, are not available.
-- **Supported Features**: BLU enhances sound effects for various in-game events in Classic Cataclysm, similar to Classic WoW. Features tied to content introduced in later expansions, such as certain reputation systems and Trading Post activities, are excluded.
-
----
-
-## 2. Alpha Branch Compatibility
-
-BLU’s alpha branch is available for those who wish to test the latest features and improvements before they are released in the stable version. The alpha branch is also compatible with the above game versions.
-
-### 2.1 Accessing the Alpha Branch
-- **CurseForge**: The alpha version of BLU can be downloaded from [CurseForge](https://www.curseforge.com/wow/addons/blu-better-level-up/files/all?filter-game-version=&filter-status=1). This version includes cutting-edge features and bug fixes that are still in testing.
-- **CurseForge App**: You can also install the alpha branch using the CurseForge app by filtering for alpha versions in the app’s add-on management section.
-
-### 2.2 What to Expect
-- **New Features**: Alpha versions include new and experimental features that may not yet be available in the stable release.
-- **Potential Bugs**: As with any alpha software, there may be bugs or instability. We encourage users to report any issues they encounter on our [Issues page](https://github.com/donniedice/BLU/issues).
+- level-up sounds
+- achievement sounds
+- quest sounds
+- reputation sounds
+- battle pet sounds
+- honor sounds
+- renown sounds
+- trading post sounds
+- delve companion sounds
+- housing sounds
 
 ---
 
-## 3. Known Compatibility Issues
+## Classic
 
-While BLU is designed to work seamlessly with the supported game versions, there are a few known issues related to the game itself:
+Classic support is handled by a separate addon:
 
-### 3.1 Double Quest Accept Sound in Classic WoW
-- **Issue**: In Classic WoW, some players might hear a double sound when accepting quests.
-- **Cause**: This is a known bug within World of Warcraft Classic and is not caused by BLU.
-- **Workaround**: There is no known workaround for this issue at the moment. We recommend checking Blizzard's support or forums for updates.
+- [BLU Classic](https://github.com/donniedice/BLU_Classic)
+
+If you are looking for Classic, Classic Era, Hardcore, Season of Discovery, or Cataclysm-specific support, use the BLU Classic project instead of this Retail branch.
 
 ---
 
-## 4. Upcoming Support
+## Alpha / Test Builds
 
-BLU is continuously updated to ensure compatibility with future versions and updates of World of Warcraft. We aim to provide support for all major updates and expansions as they are released.
+If you install an alpha or testing build of BLU, the target remains WoW Retail unless the release notes explicitly say otherwise.
 
-### 4.1 Monitoring Updates
-- **Regular Updates**: We regularly monitor updates from Blizzard to ensure that BLU remains compatible with all supported game versions.
-- **Community Feedback**: We also rely on community feedback to address any compatibility issues that may arise. If you encounter any problems, please report them on our [Issues page](https://github.com/donniedice/BLU/issues).
+Check:
+
+- [GitHub Releases](https://github.com/DonnieDice/BLU/releases)
+- [CurseForge Files](https://www.curseforge.com/wow/addons/blu-better-level-up/files/all)
+- [Current changelog summary](https://github.com/DonnieDice/BLU/blob/main/docs/CHANGES.md)
+
+---
+
+## Compatibility Notes
+
+- BLU is built for the Retail client.
+- Some sound categories depend on Retail-only game systems.
+- If WoW receives a major patch and BLU has not been updated yet, check the release notes before assuming a feature regression.

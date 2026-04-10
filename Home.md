@@ -1,23 +1,67 @@
-# Welcome to the BLU | Wiki
+# Welcome to the BLU Wiki
 
 ## What is BLU?
-**BLU | Better Level Up!** is a customizable add-on for World of Warcraft that enhances your gameplay by introducing unique sounds from a variety of popular games. It triggers these sounds during key in-game events, such as leveling up, gaining reputation, and completing quests, making your World of Warcraft experience more immersive and personalized.
+
+BLU is a Retail World of Warcraft addon that replaces default progression sounds with curated audio from BLU's built-in library, supported third-party packs, and your own custom files.
+
+This wiki is the central reference for:
+
+- installation and setup
+- profiles and sound configuration
+- custom sounds and addon sound pack integration
+- troubleshooting and contributor-facing documentation
+
+---
 
 ## Getting Started
-If you’re new to BLU, start here to learn how to install and configure the add-on. This section will guide you through the basics and help you get BLU up and running quickly.
 
-- **[Installation Instructions](Installation-Instructions)**
-- **[Supported Game Versions](Supported-Game-Versions)**
+If you are new to BLU, begin with these pages:
 
-## Documentation Overview
-Explore detailed documentation for BLU, covering everything from versioning standards to advanced customization. These documents are essential for both users and contributors.
+- [Installation Instructions](Installation-Instructions)
+- [Supported Game Versions](Supported-Game-Versions)
+- [Basic Configuration](Basic-Configuration)
+- [Customizing Sound Profiles](Customizing-Sound-Profiles)
 
-### User Guides
-- **[Basic Configuration](Basic-Configuration):** Learn how to set up and customize BLU to fit your gameplay style.
-- **[Customizing Sound Profiles](customizing-sound-profiles.md)** *(link to be added if available)*: A step-by-step guide to setting up and managing custom sound profiles.
-- **[Troubleshooting Common Issues](troubleshooting.md)** *(link to be added if available)*: Solutions to common problems and tips for troubleshooting issues with BLU.
+---
 
-### Developer Resources
-- **[Changelog Standards](Changelog-Standards):** Learn about our versioning practices and how we maintain a consistent changelog across updates.
-- **[Comprehensive Guide: Adding Custom Sounds](Sounds-Guidelines):** Follow this detailed guide to add and integrate your own custom sounds into BLU.
-- **[Interacting with the Blizzard API](blizzard-api-interaction.md)** *(link to be added if available)*: Documentation on how BLU interacts with the Blizzard API to enhance your World of Warcraft experience.
+## User Guides
+
+- [Installation Instructions](Installation-Instructions)
+- [Supported Game Versions](Supported-Game-Versions)
+- [Basic Configuration](Basic-Configuration)
+- [Customizing Sound Profiles](Customizing-Sound-Profiles)
+- [Troubleshooting Common Issues](Troubleshooting-Common-Issues)
+- [BLU Sound Pack Guide](Sounds-Guidelines)
+
+---
+
+## Developer Resources
+
+- [BLU Sound Pack Guide](Sounds-Guidelines)
+- [Interacting with the Blizzard API](Interacting-with-the-Blizzard-API)
+- [Changelog Standards](Changelog-Standards)
+- [Versioning and Changelog](https://github.com/DonnieDice/BLU/blob/main/docs/CHANGES.md)
+
+---
+
+## What BLU Currently Supports
+
+BLU currently supports WoW Retail and includes sound configuration for:
+
+- level-ups
+- achievements
+- quest events
+- reputation
+- battle pets
+- honor
+- renown
+- trading post
+- delve companion events
+- housing events
+
+BLU also supports:
+
+- user custom sounds added through the UI or slash commands
+- auto-detected third-party sound packs
+- direct addon registration for external packs
+- full BLU-compatible 3-variant sound packs

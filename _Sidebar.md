@@ -8,14 +8,14 @@
 - [Installation Instructions](Installation-Instructions)
 - [Supported Game Versions](Supported-Game-Versions)
 - [Basic Configuration](Basic-Configuration)
-- [Customizing Sound Profiles](customizing-sound-profiles.md) *(link to be added if available)*
-- [Troubleshooting Common Issues](troubleshooting.md) *(link to be added if available)*
+- [Customizing Sound Profiles](Customizing-Sound-Profiles)
+- [Troubleshooting Common Issues](Troubleshooting-Common-Issues)
 
 ## **Developer Resources**
 - [Changelog Standards](Changelog-Standards)
 - [BLU Sound Pack Guide](Sounds-Guidelines)
-- [Interacting with the Blizzard API](blizzard-api-interaction.md) *(link to be added if available)*
-- [Versioning and Changelog](https://github.com/donniedice/BLU/blob/main/docs/changelog.txt)
+- [Interacting with the Blizzard API](Interacting-with-the-Blizzard-API)
+- [Versioning and Changelog](https://github.com/DonnieDice/BLU/blob/main/docs/CHANGES.md)
 
 
 ---

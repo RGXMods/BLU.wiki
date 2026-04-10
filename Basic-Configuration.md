@@ -1,113 +1,130 @@
 # Basic Configuration
 
-## Introduction
-Once you’ve installed the BLU | Better Level Up! add-on, the next step is to configure it according to your preferences. This guide will walk you through the basic configuration options available in BLU, ensuring you get the most out of your enhanced World of Warcraft experience.
+This page covers the current BLU setup flow after installation.
 
 ---
 
-## Accessing the Configuration Panel
+## Open BLU
 
-### 1. In-Game Slash Commands
-BLU can be configured directly within World of Warcraft using simple slash commands. Here’s how to access the configuration options:
+Use:
 
-- **`/blu`**: Opens the main configuration panel.
-- **`/blu debug`**: Toggles debug mode, which is helpful for troubleshooting.
-- **`/blu welcome`**: Toggles the welcome message on login.
-- **`/blu help`**: Displays help information, including a list of available commands.
+```text
+/blu
+```
 
-To open the main configuration panel:
-1. **Log in to World of Warcraft** and enter the game.
-2. **Type `/blu`** in the chat and press `Enter`.
-3. The BLU configuration panel will appear, where you can adjust various settings.
+This opens the main BLU options panel.
 
 ---
 
-## Configuring Sound Options
+## General Tab
 
-### 2.1 Choosing Sounds for Events
+The `General` tab controls the main addon behavior:
 
-BLU allows you to assign specific sounds to different in-game events, such as leveling up, completing quests, or gaining reputation. Here’s how to customize these sounds:
+- enable or disable BLU
+- show or hide the login welcome message
+- mute BLU in instances
+- mute BLU in combat
+- choose the playback sound channel
+- adjust the selected channel volume
 
-1. **Open the BLU Configuration Panel:**
-   - Use `/blu` in the chat to bring up the options menu.
-
-2. **Navigate to the Sound Options:**
-   - In the configuration panel, locate the section labeled `Sound Options`.
-
-3. **Select Sounds for Events:**
-   - For each event (e.g., Level Up, Quest Complete), you’ll see a dropdown menu.
-   - Click the dropdown and choose from the available sounds (e.g., `Victory Fanfare`, `Achievement Unlocked`).
-   - If you’ve added custom sounds, they will also appear in these dropdowns.
-
-4. **Test Your Selection:**
-   - After selecting a sound, click the `Test Sound` button (if available) to preview how it will sound in-game.
-
-### 2.2 Adjusting Volume Levels
-
-Each sound event in BLU has independent volume controls, allowing you to fine-tune the audio experience.
-
-1. **Locate Volume Sliders:**
-   - In the `Sound Options` section, each event has an associated volume slider.
-
-2. **Adjust the Volume:**
-   - Move the slider left to decrease the volume or right to increase it.
-   - The default setting is usually 100%, but you can adjust it according to your preferences.
-
-3. **Apply Changes:**
-   - After adjusting the volume, close the panel to save your settings.
+If you are setting BLU up for the first time, start here.
 
 ---
 
-## Managing Notifications
+## Event Tabs
 
-### 3.1 Enabling/Disabling Welcome Messages
+BLU splits sound selection by event category. Depending on the tab, you can choose sounds for:
 
-BLU displays a welcome message each time you log in, which can be toggled on or off.
+- Level Up
+- Achievement
+- Quest
+- Reputation
+- Battle Pets
+- Honor
+- Renown
+- Trading Post
+- Delve
+- Housing
 
-1. **Toggle the Welcome Message:**
-   - Use the `/blu welcome` command in the chat.
-   - This will enable or disable the welcome message based on your preference.
+Each event tab lets you:
 
-### 3.2 Configuring In-Game Notifications
+- pick a sound from BLU's built-in library
+- use detected third-party pack sounds
+- use your own custom sounds
+- preview the selected sound
 
-BLU can also notify you with in-game messages when certain events occur.
+For BLU-native sounds, the event tabs also support:
 
-1. **Open the Notification Settings:**
-   - In the configuration panel, find the `Notifications` section.
+- Low
+- Medium
+- High
 
-2. **Enable/Disable Notifications:**
-   - Check or uncheck the boxes next to each notification type (e.g., Achievement Unlocked, Level Up) to enable or disable them.
-
-3. **Customize Notification Text:**
-   - Some notifications allow you to customize the message text that appears on-screen.
-   - Edit the text box and input your desired message.
+volume variants.
 
 ---
 
-## Debug Mode and Troubleshooting
+## Sounds Tab
 
-### 4.1 Enabling Debug Mode
+The `Sounds` tab gives you two main views:
 
-Debug mode is a valuable tool if you’re experiencing issues with BLU and need to identify what’s going wrong.
+1. **Installed Sound Packs**
+   - BLU built-in default sounds
+   - BLU built-in game packs
+   - user custom sounds
+   - supported third-party packs detected from other addons
 
-1. **Activate Debug Mode:**
-   - Use the `/blu debug` command in the chat.
-   - This will enable additional logging and on-screen messages that can help identify problems.
+2. **User Custom Sounds**
+   - add a custom sound
+   - review the sounds loaded into your current profile
+   - remove sounds you no longer want
 
-2. **Review Debug Information:**
-   - When debug mode is active, BLU will output more detailed information about its operations.
-   - Use this information to troubleshoot issues or report bugs to the developers.
+---
 
-### 4.2 Resetting to Default Settings
+## Profiles Tab
 
-If you’ve made changes to BLU and want to reset everything back to default:
+The `Profiles` tab lets you:
 
-1. **Open the Configuration Panel:**
-   - Type `/blu` in the chat to open the options menu.
+- create a new profile
+- rename a profile
+- reset a profile
+- copy the active profile
+- apply presets to the active profile
 
-2. **Reset to Defaults:**
-   - In the configuration panel, look for a `Reset to Default` button.
-   - Click this button to restore all BLU settings to their original state.
+Profiles store your:
 
-3. **Confirm Reset:**
-   - You may be asked to confirm your action. Click `Yes` to proceed with the reset.
+- selected sounds
+- volume choices
+- module toggles
+- general behavior settings
+
+For more detail, see [Customizing Sound Profiles](Customizing-Sound-Profiles).
+
+---
+
+## Slash Commands
+
+Common commands:
+
+```text
+/blu
+/blu help
+/blu debug
+/blu status
+/blu enable
+/blu disable
+/blu refresh
+/blu rescan
+/blu addcustom myfile
+/blu removecustom path
+```
+
+---
+
+## Recommended First-Time Setup
+
+1. Open `/blu`
+2. In `General`, choose your playback channel
+3. In `Level Up`, choose your main level-up sound
+4. In `Achievement` and `Quest`, pick your most-used progression sounds
+5. Open `Sounds` if you want to add custom files
+6. Open `Profiles` if you want a separate setup for another character or playstyle
