@@ -1,6 +1,11 @@
 # BLU Sound Pack Guide
 
-This page covers the current BLU-compatible workflow for:
+This page clarifies both supported BLU sound pack styles:
+
+- simple single-file packs registered like third-party sound packs
+- full BLU-compatible packs with `low`, `medium`, and `high` variants
+
+It also covers:
 
 - building a separate addon that registers a sound pack with BLU
 - creating a sound with `low`, `medium`, and `high` volume variants
@@ -12,7 +17,7 @@ The old `edit BLU files directly` workflow is no longer the recommended path.
 
 ## Overview
 
-BLU supports two different integration styles:
+BLU supports two different sound pack styles:
 
 1. **Full BLU-compatible sound pack**
    - best option for addon authors
@@ -24,7 +29,7 @@ BLU supports two different integration styles:
    - registers through `BLU:RegisterExternalSoundPack(...)`
    - does **not** use BLU's 3-variant volume switching
 
-If you want a sound pack that behaves like BLU's built-in packs, use the first option.
+Both are valid. Use the one that matches the kind of pack you want to publish.
 
 ---
 
@@ -227,13 +232,13 @@ If your pack does not appear:
 
 ## Quick Reference
 
-Use this for full BLU behavior:
+Use this for a full BLU-compatible 3-volume pack:
 
 ```lua
 BLU:RegisterSoundPack(...)
 ```
 
-Use this for simple direct-path bridge entries:
+Use this for a simple single-file third-party style pack:
 
 ```lua
 BLU:RegisterExternalSoundPack(...)
